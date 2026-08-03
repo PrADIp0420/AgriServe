@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/Agriserve Logo.png" alt="AgriServe logo" width="160" />
+  <img src=".client/src/assets/Agriserve Logo.png" alt="AgriServe logo" width="160" />
 </p>
 
 <h1 align="center">🌾 AgriServe</h1>
