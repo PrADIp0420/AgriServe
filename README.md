@@ -12,6 +12,10 @@
   <img src="https://img.shields.io/badge/database-MongoDB-47A248.svg?logo=mongodb&logoColor=white" alt="MongoDB">
 </p>
 
+<p align="center">
+  🎥 <a href="https://drive.google.com/file/d/1q1vErbhkvVOfW4EdFb938JlBpu_f_TdI/view?usp=sharing"><b>Watch Demo Video</b></a>
+</p>
+
 ---
 
 ## 📁 Project Structure
@@ -47,6 +51,10 @@ agriserve-mern/
 - **AI Chat** — Backend-powered contextual farming assistant
 - **DB Seeding** — Auto-seeds providers & transport on first run
 - **Responsive** — Mobile-first, max-width 480px app shell
+
+## 🎥 Demo Video
+
+Watch a walkthrough of AgriServe here: [https://drive.google.com/file/d/1q1vErbhkvVOfW4EdFb938JlBpu_f_TdI/view?usp=sharing](https://drive.google.com/file/d/1q1vErbhkvVOfW4EdFb938JlBpu_f_TdI/view?usp=sharing)
 
 ## 🚀 Local Development
 
