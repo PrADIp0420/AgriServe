@@ -2,7 +2,7 @@
   <img src="/client/src/assets/Agriserve%20Logo.png" alt="AgriServe logo" width="160" />
 </p>
 
-<h1 align="center">🌾 AgriServe</h1>
+<h1 align="center">AgriServe</h1>
 <p align="center"><b>AI-powered agricultural services platform</b><br/>Machinery · Manpower · Transport</p>
 
 <p align="center">
